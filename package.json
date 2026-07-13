@@ -1,0 +1,34 @@
+{
+  "name": "slackops-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SlackOps AI: an autonomous engineering assistant for Slack with RAG, MCP tools, and Block Kit workflows.",
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "mcp-server",
+    "slack-app"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:backend": "node backend/src/index.js",
+    "dev:mcp": "node mcp-server/src/index.js",
+    "dev:slack": "node slack-app/src/app.js",
+    "ingest": "node backend/src/ingest.js",
+    "test": "node scripts/release-shape-test.js && node scripts/app-mention-test.js",
+    "check": "node --check backend/src/index.js && node --check backend/src/rag.js && node --check mcp-server/src/index.js && node --check slack-app/src/app.js && node --check slack-app/src/appMention.js && node --check scripts/app-mention-test.js",
+    "make-architecture": "python scripts/make-architecture-png.py"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "@slack/bolt": "^4.3.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.19.2",
+    "openai": "^4.76.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=20"
+  }
+}

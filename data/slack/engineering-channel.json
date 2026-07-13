@@ -1,0 +1,66 @@
+{
+  "workspace": "AeroTech Robotics",
+  "channel": "eng-platform",
+  "messages": [
+    {
+      "ts": "2026-06-28T09:10:00Z",
+      "channel": "eng-platform",
+      "user": "Lucas Romero",
+      "text": "Uploaded MCU-PWR-REV-C release-candidate-3. This is the latest PCB design for supplier review, not REV-D."
+    },
+    {
+      "ts": "2026-06-28T09:25:00Z",
+      "channel": "eng-platform",
+      "user": "Maya Chen",
+      "text": "Firmware v2.3 changed the motor phase-current debounce from 6 ms to 2 ms. It improves stall detection but may be too aggressive on CSB-11."
+    },
+    {
+      "ts": "2026-06-29T13:05:00Z",
+      "channel": "eng-platform",
+      "user": "Elena Brooks",
+      "text": "TR-88 reproduced the motor controller failure at 240 mV battery ripple. We saw MC_FAULT_PHASE_CURRENT_SPIKE during yaw correction."
+    },
+    {
+      "ts": "2026-06-29T13:20:00Z",
+      "channel": "eng-platform",
+      "user": "Priya Nair",
+      "text": "Decision: use v2.3.1-rc2 for CSB-11. The board-aware 4 ms debounce looks like the right mitigation."
+    },
+    {
+      "ts": "2026-06-30T16:40:00Z",
+      "channel": "eng-platform",
+      "user": "Jordan Lee",
+      "text": "Open question from release readiness: who owns firmware validation sign-off for the 12-hour thermal sweep?"
+    },
+    {
+      "ts": "2026-06-30T16:45:00Z",
+      "channel": "eng-platform",
+      "user": "Maya Chen",
+      "text": "I own the firmware patch behavior. Elena owns validation execution once the sign-off owner is explicit."
+    },
+    {
+      "ts": "2026-07-01T10:02:00Z",
+      "channel": "eng-platform",
+      "user": "Elena Brooks",
+      "text": "We are blocked because nobody knows who owns the firmware validation task. I can run the sweep today if ownership is clarified."
+    },
+    {
+      "ts": "2026-07-01T10:15:00Z",
+      "channel": "eng-platform",
+      "user": "Samir Patel",
+      "text": "Telemetry parser compatibility is a medium risk. I will verify motor_health_v3 and motor_health_v4 by EOD."
+    },
+    {
+      "ts": "2026-07-01T11:00:00Z",
+      "channel": "eng-platform",
+      "user": "Lucas Romero",
+      "text": "Mechanical still needs to confirm J14 clearance before Friday, but it should not block firmware validation."
+    },
+    {
+      "ts": "2026-07-02T08:30:00Z",
+      "channel": "eng-platform",
+      "user": "Priya Nair",
+      "text": "Suggested next step: Maya confirms patch owner, Elena runs the thermal sweep, Jordan records the release sign-off."
+    }
+  ]
+}

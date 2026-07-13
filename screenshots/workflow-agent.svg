@@ -1,0 +1,31 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="900" fill="#F8F8F8"/>
+  <rect x="0" y="0" width="280" height="900" fill="#3F0E40"/>
+  <text x="32" y="64" font-family="Arial" font-size="28" font-weight="700" fill="#FFFFFF">AeroTech Robotics</text>
+  <text x="32" y="132" font-family="Arial" font-size="20" fill="#D9C2DA"># eng-platform</text>
+  <text x="320" y="70" font-family="Arial" font-size="30" font-weight="700" fill="#1D1C1D">Autonomous Workflow Agent</text>
+  <rect x="330" y="140" width="970" height="88" rx="8" fill="#FFFFFF" stroke="#DDDDDD"/>
+  <text x="354" y="174" font-family="Arial" font-size="18" font-weight="700" fill="#1D1C1D">Elena</text>
+  <text x="354" y="202" font-family="Arial" font-size="18" fill="#1D1C1D">We are blocked because nobody knows who owns the firmware validation task.</text>
+  <rect x="330" y="260" width="970" height="390" rx="8" fill="#FFFFFF" stroke="#DDDDDD"/>
+  <text x="354" y="304" font-family="Arial" font-size="24" font-weight="700" fill="#1D1C1D">SlackOps AI Recommendation</text>
+  <rect x="850" y="292" width="390" height="174" rx="8" fill="#F4F7FB" stroke="#BFD7FF"/>
+  <text x="875" y="324" font-family="Arial" font-size="18" font-weight="700" fill="#1D1C1D">Agent Activity</text>
+  <text x="875" y="354" font-family="Arial" font-size="15" fill="#1D1C1D">✓ Understanding request</text>
+  <text x="875" y="380" font-family="Arial" font-size="15" fill="#1D1C1D">✓ Calling MCP tool: search_slack_history()</text>
+  <text x="875" y="406" font-family="Arial" font-size="15" fill="#1D1C1D">✓ Calling MCP tool: create_task()</text>
+  <text x="875" y="432" font-family="Arial" font-size="15" fill="#1D1C1D">✓ Generating recommendation</text>
+  <text x="875" y="456" font-family="Arial" font-size="13" fill="#4B5563">Sources: ownership thread | Confidence: medium</text>
+  <text x="354" y="352" font-family="Arial" font-size="18" fill="#1D1C1D">I found likely owner signals in recent channel history:</text>
+  <text x="382" y="390" font-family="Arial" font-size="17" fill="#333333">• Maya Chen owns firmware patch behavior.</text>
+  <text x="382" y="420" font-family="Arial" font-size="17" fill="#333333">• Elena Brooks owns validation execution once sign-off owner is explicit.</text>
+  <text x="382" y="450" font-family="Arial" font-size="17" fill="#333333">• Jordan Lee should record release sign-off.</text>
+  <rect x="354" y="490" width="820" height="86" rx="8" fill="#F7F7F7" stroke="#DDDDDD"/>
+  <text x="380" y="522" font-family="Arial" font-size="17" font-weight="700" fill="#1D1C1D">Proposed task: Resolve firmware validation ownership blocker</text>
+  <text x="380" y="552" font-family="Arial" font-size="16" fill="#333333">Owner: Maya Chen | Severity: high | Due: today EOD</text>
+  <rect x="354" y="595" width="180" height="42" rx="6" fill="#007A5A"/>
+  <text x="384" y="623" font-family="Arial" font-size="16" font-weight="700" fill="#FFFFFF">Post message</text>
+  <rect x="552" y="595" width="150" height="42" rx="6" fill="#FFFFFF" stroke="#BBBBBB"/>
+  <text x="582" y="623" font-family="Arial" font-size="16" font-weight="700" fill="#1D1C1D">Approve task</text>
+  <text x="330" y="760" font-family="Arial" font-size="20" font-weight="700" fill="#1D1C1D">Devpost placeholder: agent moves from blocker to owner discovery and task proposal</text>
+</svg>

@@ -1,0 +1,4 @@
+packages:
+  - backend
+  - mcp-server
+  - slack-app
