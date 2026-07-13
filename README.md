@@ -21,13 +21,6 @@ Agent Activity:
 
 The trace intentionally shows tools called, retrieved sources, and confidence score without exposing chain-of-thought.
 
-Judge-ready files:
-
-- [FINAL_DEMO_FLOW.md](FINAL_DEMO_FLOW.md)
-- [FINAL_JUDGE_CHECKLIST.md](FINAL_JUDGE_CHECKLIST.md)
-- [architecture.png](architecture.png)
-- [screenshots/](screenshots/)
-
 ## Problem Statement
 
 Engineering teams lose hours every week searching across docs, Slack threads, test reports, and ownership history. The hardest blockers are often not technical facts alone. They are coordination gaps: "Who owns this?", "What changed?", "Which doc is authoritative?", and "What decision did we make last week?"
@@ -185,15 +178,6 @@ Create a Slack app with:
 - Socket Mode enabled
 - Interactivity enabled
 - Event subscriptions for message events and app mentions
-
-## Screenshots
-
-Devpost-ready placeholders are included. Replace them with real Slack screenshots after recording the connected workspace demo:
-
-- [screenshots/question-answer.svg](screenshots/question-answer.svg)
-- [screenshots/channel-summary.svg](screenshots/channel-summary.svg)
-- [screenshots/blockers.svg](screenshots/blockers.svg)
-- [screenshots/workflow-agent.svg](screenshots/workflow-agent.svg)
 
 ## Hackathon Submission Description
 
