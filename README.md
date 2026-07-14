@@ -82,7 +82,6 @@ slackops-ai/
 |   `-- make-architecture-png.py
 |-- architecture.png
 |-- architecture.svg
-|-- demo-script.md
 |-- package.json
 `-- README.md
 ```

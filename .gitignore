@@ -4,3 +4,15 @@ node_modules/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Local submission materials
+DEVPOST_SUBMISSION.md
+FINAL_RELEASE_REPORT.md
+RECORDING_CHECKLIST.md
+SUBMISSION_TRUTH_AUDIT.md
+THREE_MINUTE_DEMO_SCRIPT.md
+demo-script.md
+devpost-thumbnail.png
+devpost-thumbnail.svg
+scripts/make-devpost-thumbnail.py
+screenshots/
